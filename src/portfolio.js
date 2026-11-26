@@ -271,7 +271,7 @@ const bigProjects = {
       footerLink: [
         {
           name: "Visit Website",
-          url: "https://cryhub.io"
+          url: "https://cryhub.ir"
         }
       ]
     },
